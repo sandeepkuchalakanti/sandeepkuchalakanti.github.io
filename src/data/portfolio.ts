@@ -51,16 +51,39 @@ export const education = [
 
 export const experience = [
   {
+    company: 'Origintek Solutions LLC',
+    role: 'Lead IT Talent Acquisition Executive',
+    place: 'Charlotte, North Carolina (Remote)',
+    period: 'August 2025 – Present',
+    points: [
+      'Lead end-to-end enterprise contract hiring for the US market, from sourcing and screening to closing placements.',
+      'Work with US vendors and enterprise clients, and negotiate rates and terms with consultants and clients.',
+      'Work with the recruitment team to meet hiring goals, tracking every step in applicant tracking systems.',
+      'See first-hand which cloud and DevOps skills employers ask for (Linux, Docker, AWS, CI/CD), which guides what I learn and build.',
+    ],
+  },
+  {
+    company: 'Origintek Solutions LLC',
+    role: 'Talent Acquisition Executive',
+    place: 'Charlotte, North Carolina (Remote)',
+    period: 'July 2024 – August 2025',
+    points: [
+      'Sourced, screened and marketed IT consultants to US vendors and clients.',
+      'Built strong relationships with US-based vendors and clients.',
+      'Negotiated rates and terms, and gave post-placement support to keep consultants and clients satisfied.',
+      'Promoted to Lead IT Talent Acquisition Executive in August 2025.',
+    ],
+  },
+  {
     company: 'Indian Railway Catering and Tourism Corporation (IRCTC)',
     role: 'Intern',
     place: 'India',
     period: 'March 2024 – April 2024',
     points: [
       'Assisted with marketing strategies to promote IRCTC services, focusing on the Bharat Gaurav Special Tourist Train Package.',
-      'Conducted research and analysis for the MBA project "Tourist Satisfaction with the IRCTC Bharat Gaurav Special Tourist Train Package".',
+      'Conducted research and analysis for the MBA project on tourist satisfaction with the IRCTC Bharat Gaurav Special Tourist Train Package.',
       'Took part in a guided tour on the train to assess customer satisfaction and service efficiency.',
-      'Supported customer service, addressing inquiries and resolving issues.',
-      'Contributed to promotional event planning and market research on customer preferences.',
+      'Supported customer service and contributed to promotional event planning and market research.',
     ],
   },
 ];
